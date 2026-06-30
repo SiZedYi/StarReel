@@ -1,0 +1,21 @@
+spring.application.name=
+server.port=
+server-url=
+
+#Config mysql
+
+spring.jpa.hibernate.ddl-auto=
+spring.datasource.url=
+spring.datasource.username=
+spring.datasource.password=
+spring.jpa.show-sql=true
+
+#Config Multipart
+spring.servlet.multipart.enabled=true
+spring.servlet.multipart.max-file-size=300MB
+spring.servlet.multipart.max-request-size=300MB
+
+#Config Storage
+storage.local.root=uploads
+storage.local.video-folder=videos
+storage.local.cover-folder=covers
